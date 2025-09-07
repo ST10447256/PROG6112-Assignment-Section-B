@@ -99,44 +99,6 @@ Location (as X and Y coordinates)
 
 The victim presses OK to confirm sending an alert.
 
-The program finds the nearest police station by calculating Euclidean distance:
-
-𝑑
-𝑖
-𝑠
-𝑡
-𝑎
-𝑛
-𝑐
-𝑒
-=
-(
-𝑥
-1
-−
-𝑥
-2
-)
-2
-+
-(
-𝑦
-1
-−
-𝑦
-2
-)
-2
-distance=
-(x1−x2)
-2
-+(y1−y2)
-2
-	​
-
-
-where (x1, y1) is the victim’s location, and (x2, y2) is a station’s location.
-
 The system starts the voice recorder simulation.
 
 A final report appears in a pop-up window showing:
@@ -211,6 +173,3 @@ Real GPS locations instead of coordinates.
 Actual voice recording integration.
 
 Sending alerts via SMS or internet.
-
-✅ In short:
-This program is a first-year Java project that tackles a serious problem (GBV) while demonstrating programming fundamentals like advanced arrays and inheritance in a structured, meaningful way.
